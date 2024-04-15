@@ -1,37 +1,34 @@
 ---
-base_model: 
-- OEvortex/PixelGen
-- UnfilteredAI/NSFW-gen
+base_model: OEvortex/PixelGen
 license: other
 language:
-  - en
+- en
 library_name: diffusers
 pipeline_tag: text-to-image
 tags:
-  - NSFW
-  - UnfilteredAI
-  - Anime
-  - Text-to-Image
+- NSFW
+- UnfilteredAI
 ---
 
-**Model Name:** NSFW-GEN-ANIME
+**Model Name:** NSFW-gen-v2
 
-**Type:** Anime Text-to-Image Generator
+**Type:** Text-to-Image Generator
 
-**Description:** NSFW-GEN-ANIME is a text-to-anime image generator developed by UnfilteredAI. This model is designed to generate various kinds of images, including explicit and NSFW (Not Safe For Work) content, from textual inputs.
+**Description:** NSFW-gen is an text-to-image generator developed by UnfilteredAI. This model is designed to generate all kinds on images including explicit and NSFW (Not Safe For Work) images from textual inputs.
 
 **Features:**
-- **Anime Output:** The model produces uncensored and potentially explicit anime-style images based on textual inputs.
+- **Uncensored Output:** The model produces uncensored and potentially explicit images based on textual inputs.
 - **Tensor Type:** Operates with FP16 tensor type for optimized performance and efficiency.
-- **Large Model Size:** With 3.47 billion parameters, the model offers a vast capacity for learning and generating diverse anime imagery.
-- **Community Engagement:** As part of UnfilteredAI's open-source initiatives, the model encourages collaboration and contributions from the AI community.
+- **Large Model Size:** With 3.47 billion parameters, the model offers a vast capacity for learning and generating diverse imagery.
+- **Community Engagement:** As part of MysteriousAI's open source initiatives, the model encourages collaboration and contributions from the AI community.
+
 
 **Usage Guidelines:**
-- **Responsible Use:** Users are advised to exercise discretion and responsibility when generating content with this model.
+- **Responsible Use:** Exercise discretion and responsibility when generating content with this model.
 - **Age Restriction:** Due to the explicit nature of the generated content, usage is restricted to individuals over the legal age in their jurisdiction.
-- **Ethical Considerations:** Avoid using the model to create harmful or offensive anime imagery.
+- **Ethical Considerations:** Avoid using the model to create harmful or offensive imagery.
 
 **Get Involved:**
-- **Contribute:** Help enhance the capabilities and ethical considerations of the model by contributing to its development on UnfilteredAI's open-source platform.
-- **Explore:** Dive into the anime imagery produced by the model to explore its creative potential and applications.
-- **Connect:** Engage with the UnfilteredAI community to share insights, feedback, and ideas related to NSFW anime content generation and AI ethics.
+- **Contribute:** Help enhance the capabilities and ethical considerations of the model by contributing to its development on MysteriousAI's open source platform.
+- **Explore:** Dive into the uncensored AI-generated imagery produced by the model to explore its creative potential and applications.
+- **Connect:** Engage with the MysteriousAI community to share insights, feedback, and ideas related to NSFW content generation and AI ethics.
