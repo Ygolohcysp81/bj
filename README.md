@@ -23,7 +23,7 @@ tags:
 **Features:**
 - **Uncensored Output:** The model produces uncensored and potentially explicit images based on textual inputs.
 - **Tensor Type:** Operates with FP16 tensor type for optimized performance and efficiency.
-- ** Model Size:** With 3.47 billion parameters, the model offers a vast capacity for learning and generating diverse imagery.
+- **Model Size:** With 3.47 billion parameters, the model offers a vast capacity for learning and generating diverse imagery.
 - **3D Style Rendering:** The model now includes 3D style/image rendering capability to generate more realistic images. (Use 3d, 3d style in your prompt)
 
 **Usage Guidelines:**
