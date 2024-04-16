@@ -10,6 +10,7 @@ tags:
 - UnfilteredAI
 - 3d
 - text-to-image
+- not-for-all-audiences
 ---
 
 **Model Name:** NSFW-gen-v2
@@ -29,4 +30,3 @@ tags:
 **Usage Guidelines:**
 - **Responsible Use:** Exercise discretion and responsibility when generating content with this model.
 - **Age Restriction:** Due to the explicit nature of the generated content, usage is restricted to individuals over the legal age in their jurisdiction.
-
