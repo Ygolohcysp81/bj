@@ -10,6 +10,7 @@ tags:
 - UnfilteredAI
 - 3d
 - text-to-image
+- Not-For-All-Audiences
 ---
 
 **Model Name:** NSFW-gen-v2
