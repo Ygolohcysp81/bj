@@ -6,11 +6,10 @@ language:
 library_name: diffusers
 pipeline_tag: text-to-image
 tags:
-- NSFW
 - UnfilteredAI
 - 3d
 - text-to-image
-- not-for-all-audience
+- not-for-all-audiences
 ---
 
 **Model Name:** NSFW-gen-v2
