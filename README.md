@@ -11,6 +11,7 @@ tags:
 - 3d
 - text-to-image
 - Not-For-All-Audiences
+- NFAA
 ---
 
 **Model Name:** NSFW-gen-v2
