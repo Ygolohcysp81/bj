@@ -3,6 +3,7 @@ base_model: OEvortex/PixelGen
 license: other
 language:
 - en
+- pt
 library_name: diffusers
 pipeline_tag: text-to-image
 tags:
@@ -29,4 +30,3 @@ tags:
 **Usage Guidelines:**
 - **Responsible Use:** Exercise discretion and responsibility when generating content with this model.
 - **Age Restriction:** Due to the explicit nature of the generated content, usage is restricted to individuals over the legal age in their jurisdiction.
-
