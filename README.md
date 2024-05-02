@@ -4,6 +4,7 @@ license: other
 language:
 - en
 - pt
+- th
 library_name: diffusers
 pipeline_tag: text-to-image
 tags:
