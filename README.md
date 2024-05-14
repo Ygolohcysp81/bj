@@ -3,8 +3,7 @@ base_model: OEvortex/PixelGen
 license: other
 language:
 - en
-- pt
-- th
+- fa
 library_name: diffusers
 pipeline_tag: text-to-image
 tags:
