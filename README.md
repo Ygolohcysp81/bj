@@ -3,13 +3,10 @@ base_model: OEvortex/PixelGen
 license: other
 language:
 - en
-- pt
-- th
 library_name: diffusers
 pipeline_tag: text-to-image
 tags:
 - UnfilteredAI
-- 3d
 - text-to-image
 - not-for-all-audiences
 ---
